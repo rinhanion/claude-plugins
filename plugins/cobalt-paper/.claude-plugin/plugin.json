@@ -1,0 +1,6 @@
+{
+  "name": "cobalt-paper",
+  "version": "0.1.0",
+  "description": "Claude デスクトップアプリの配色と会話の見た目を、自作デザインシステム Cobalt Paper(青みの白の台紙とコバルト1色)にするテーマのプラグイン",
+  "keywords": ["テーマ", "見た目", "Cobalt Paper", "デスクトップアプリ"]
+}

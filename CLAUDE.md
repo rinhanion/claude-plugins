@@ -55,6 +55,7 @@ plugins/<name>/
 | `daily-log` | Claude Code のセッション履歴から 1 日 1 ファイルの日次ログを作る。保存先はユーザー設定。毎朝 launchd → `claude -p` で未作成の日をまとめて作る |
 | `feed-digest` | 購読 RSS/Atom フィードの新着を日本語ダイジェストにし、チェックした記事だけ本文を Markdown で保存。保存先・購読先はユーザー設定 |
 | `self-clone` | 判断軸・判断ログ・好みをリポジトリ外の置き場(場所はユーザー設定)から読んで判断・提案の根拠にし、「好みに残して」「判断ログに残して」で置き場に書く。書き方の手順は置き場の CLAUDE.md に従う |
+| `cobalt-paper` | デスクトップアプリの見た目を Cobalt Paper にするテーマ(フックモジュール `hooks/register.ts`)。色の正本は vault の `cobalt-paper.css` |
 
 `note-draft` と `session-neta` は連携する: `session-neta` が `~/blog-neta/sessions/` の
 ネタ帳を選んで文脈を補い、本文執筆は文体プロファイル(`STYLE.md`)を持つ `note-draft` に渡す。

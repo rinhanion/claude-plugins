@@ -64,6 +64,11 @@
       "name": "self-clone",
       "source": "./plugins/self-clone",
       "description": "本人の判断軸・判断ログ・好みをリポジトリ外の置き場から読んで判断や提案の根拠にし、「好みに残して」「判断ログに残して」で置き場に書くプラグイン"
+    },
+    {
+      "name": "cobalt-paper",
+      "source": "./plugins/cobalt-paper",
+      "description": "Claude デスクトップアプリの配色と会話の見た目を、自作デザインシステム Cobalt Paper(青みの白の台紙とコバルト1色)にするテーマのプラグイン"
     }
   ]
 }

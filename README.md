@@ -47,3 +47,4 @@ claude plugin update <プラグイン名>@hiroki-plugins
 | [daily-log](plugins/daily-log/README.md) | Claude Codeのセッション履歴から、やったこと・気づき・繰り返し出てきた作業を1日1ファイルの日次ログにまとめ、毎朝の自動実行で前日分と未作成の日を作るプラグイン |
 | [feed-digest](plugins/feed-digest/README.md) | 購読しているRSS/Atomフィードの新着を、要約・視点の一言・おすすめ度つきの日本語ダイジェストにまとめ、チェックした記事だけ本文をMarkdownで保存するプラグイン |
 | [self-clone](plugins/self-clone/README.md) | 本人の判断軸・判断ログ・好みをリポジトリ外の置き場から読んで判断や提案の根拠にし、「好みに残して」「判断ログに残して」で置き場に書くプラグイン |
+| [cobalt-paper](plugins/cobalt-paper/README.md) | Claude デスクトップアプリの配色と会話の見た目を、自作デザインシステム Cobalt Paper(青みの白の台紙とコバルト1色)にするテーマのプラグイン |
